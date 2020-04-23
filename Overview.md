@@ -23,5 +23,7 @@ The game server is a version of your game, built as a server from Unity. That me
 
 In fact, you will make your game in Unity and when you are ready to build it, you will have to build it twice. One time for your players and another time for the server.
 
+***
+
 
 With all those informations you are now ready to start making your multiplayer game!
